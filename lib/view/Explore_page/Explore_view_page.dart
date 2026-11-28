@@ -188,6 +188,7 @@ class ExploreViewPage extends StatelessWidget {
 
         centerTitle: true,
       ),
+
       body: SingleChildScrollView(
         scrollDirection: Axis.vertical,
         child: Padding(
