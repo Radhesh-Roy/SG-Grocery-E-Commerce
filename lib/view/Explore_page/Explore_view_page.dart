@@ -185,6 +185,7 @@ class ExploreViewPage extends StatelessWidget {
           "Explore",
           style: TextStyle(fontWeight: FontWeight.w700, fontSize: 22),
         ),
+
         centerTitle: true,
       ),
       body: SingleChildScrollView(
