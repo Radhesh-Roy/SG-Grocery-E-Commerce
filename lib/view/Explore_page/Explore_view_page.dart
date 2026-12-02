@@ -174,7 +174,6 @@ class ExploreViewPage extends StatelessWidget {
         ],
       );
     }
-
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
