@@ -19,7 +19,6 @@ class ExploreViewPage extends StatelessWidget {
       return Column(
         children: [
           Row(
-
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               InkWell(
@@ -30,7 +29,6 @@ class ExploreViewPage extends StatelessWidget {
                     arguments: categoryKey,
                   );
                 },
-
                 child: Text(
                   sectionTitle,
                   style: const TextStyle(
