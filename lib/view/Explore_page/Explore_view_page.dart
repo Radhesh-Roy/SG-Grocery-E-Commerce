@@ -13,7 +13,6 @@ class ExploreViewPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final HomeController controller = Get.put(HomeController());
     final CartController cartController = Get.put(CartController());
-
     Widget buildCategorySection(String sectionTitle, String categoryKey) {
       List products = controller.categoryProduct[categoryKey] ?? [];
       return Column(
