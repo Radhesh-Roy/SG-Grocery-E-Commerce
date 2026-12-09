@@ -45,7 +45,6 @@ class ExploreViewPage extends StatelessWidget {
                     arguments: categoryKey,
                   );
                 },
-
                 child: const Text(
                   "See All",
                   style: TextStyle(
