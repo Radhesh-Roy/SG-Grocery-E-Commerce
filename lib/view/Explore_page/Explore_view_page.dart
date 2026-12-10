@@ -18,7 +18,6 @@ class ExploreViewPage extends StatelessWidget {
       return Column(
         children: [
           Row(
-
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               InkWell(
